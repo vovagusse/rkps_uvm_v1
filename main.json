@@ -1,0 +1,19 @@
+{
+    "load_const" : {
+        "dest_addr":7,
+        "val": 1
+    },
+    "read" : {
+        "dest_addr": 2, 
+        "shift": 171,
+        "source_addr": 4
+    },
+    "write" : {
+        "dest_addr": 15,
+        "source_addr": 3
+    },
+    "bswap" : {
+        "dest_addr": 11,
+        "source_addr": 5
+    }
+}
